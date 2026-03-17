@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Анализатор трафика</title>
+</head>
+<body>
+    <h1>Загрузите файлы трафика (CSV)</h1>
+    <form method="post" action="/analyze" enctype="multipart/form-data">  <!-- Исправлено здесь -->
+        <input type="file" name="files" multiple>
+        <button type="submit">Анализировать</button>
+    </form>
+</body>
+</html>
